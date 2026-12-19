@@ -10,8 +10,8 @@
   "image_base_path": "/images/anonymous_reports",
   "image_storage": "github_pages",
   "images_mirrored": true,
-  "last_successful_sync": "2026-12-19T14:22:22.665516Z",
-  "last_updated": "2026-12-19T14:22:22.665516Z",
+  "last_successful_sync": "2026-12-19T18:39:56.420587Z",
+  "last_updated": "2026-12-19T18:39:56.420587Z",
   "mirror_type": "full_replica",
   "mirrors": [
     "https://Bitgamb.github.io/anonymous-pothole-reports-mirror-1",
@@ -26,5 +26,5 @@
   "total_cells": 1,
   "total_images": 1,
   "total_records": 1,
-  "version": "2026-12-19T14:22:22.665516Z"
+  "version": "2026-12-19T18:39:56.420587Z"
 }
